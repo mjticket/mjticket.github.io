@@ -562,7 +562,7 @@ footer p+p{margin-top:6px}
         <h2>หนังที่กำลังฉายตอนนี้</h2>
         <p>กดที่เรื่องที่สนใจเพื่อดูรายละเอียด แล้วทักไลน์จองเรื่องนั้นได้ทันที</p>
       </div>
-      <div class="head-side"><button class="btn btn-ink btn-sm" type="button" data-open-quick>จองแบบเลือกง่าย</button><span class="updated">อัปเดตล่าสุด 27 พ.ย. 2569</span></div>
+      <div class="head-side"><button class="btn btn-ink btn-sm" type="button" data-open-quick>จองแบบเลือกง่าย</button><span class="updated">อัปเดตล่าสุด 4 ธ.ค. 2569</span></div>
     </div>
 
     <div id="status-seg" aria-label="สถานะหนัง"></div>
@@ -788,8 +788,17 @@ var LINE_ID = "@100lyqpy";   // LINE Official Account ID ของร้าน (
 var ADD_URL = "https://lin.ee/y0xhrJ6";   // ลิงก์แอดเพื่อนของร้าน
 var ADD_LABEL = "lin.ee/y0xhrJ6";
 
-/* ===== ข้อมูลหนัง (ตารางฉาย Major Cineplex ณ 27 พ.ย. 2569) ===== */
+/* ===== ข้อมูลหนัง (ตารางฉาย Major Cineplex ณ 4 ธ.ค. 2569) ===== */
 var MOVIES = [
+  {id:"rl", th:"เรียน แลก ผี", en:"Rean Lag Phee", g:["สยองขวัญ"], m:105, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"vn", th:"คืนเดือด 2", en:"Violent Night 2", g:["แอ็คชัน", "ตลก", "แฟนตาซี"], m:110, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"ab", th:"นรกห้วงลึก", en:"", g:["แอ็คชัน", "ระทึกขวัญ"], m:95, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"yl", th:"ระหว่างดาว ระหว่างเรา", en:"You Like a Star", g:["ชีวิต", "โรแมนติก"], m:135, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"yc", th:"You Can See Everything", en:"", g:["อาชญากรรม", "สารคดี"], m:174, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"dn", th:"ดูน", en:"Dune", g:["ผจญภัย", "ชีวิต", "วิทยาศาสตร์"], m:155, f:["IMAX", "4DX", "Atmos"], d:"3 ธ.ค.", s:"showing"},
+  {id:"ds", th:"ฤดูประหลาด", en:"", g:["สารคดี", "เพลง"], m:84, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"dc", th:"ยอดนักสืบจิ๋วโคนัน บทส่งท้ายสีชาด", en:"", g:["แอนิเมชัน", "ตลก", "ชีวิต", "โรแมนติก"], m:65, f:[], d:"3 ธ.ค.", s:"showing"},
+  {id:"sw", th:"สวิงสวรรค์ ชนชั้นใต้ตีน", en:"", g:["ตลก", "ชีวิต"], m:100, f:[], d:"3 ธ.ค.", s:"showing"},
   {id:"hx", th:"มหัศจรรย์เวทมนตร์อลเวง", en:"Hexed", g:["ผจญภัย", "แอนิเมชัน", "ตลก", "แฟนตาซี"], m:109, f:[], d:"26 พ.ย.", s:"showing"},
   {id:"fo", th:"ศึกครอบครัวตัวแสบ", en:"Focker-in-Law", g:["ตลก", "โรแมนติก"], m:105, f:[], d:"26 พ.ย.", s:"showing"},
   {id:"ph", th:"ผ่าจ้าน", en:"Pha Chan", g:["แฟนตาซี", "สยองขวัญ"], m:115, f:[], d:"26 พ.ย.", s:"showing"},
@@ -797,39 +806,26 @@ var MOVIES = [
   {id:"kc", th:"คลับคิดส์", en:"Club Kid", g:["ตลก", "ชีวิต"], m:126, f:[], d:"26 พ.ย.", s:"showing"},
   {id:"cb", th:"กาลครั้งหนึ่งกับคลิฟฟ์ บูธ และความบรรลัยไม่มีพัก", en:"The Adventures of Cliff Booth", g:["ตลก", "ชีวิต", "ระทึกขวัญ"], m:140, f:["IMAX"], d:"25 พ.ย.", s:"showing"},
   {id:"rs", th:"Rascal Does Not Dream of a Dear Friend", en:"", g:["แอนิเมชัน", "ชีวิต", "แฟนตาซี", "โรแมนติก"], m:118, f:[], d:"21 พ.ย.", s:"showing"},
-  {id:"hg", th:"เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม", en:"The Hunger Games: Sunrise on the Reaping", g:["แอ็คชัน", "ผจญภัย", "แฟนตาซี", "วิทยาศาสตร์", "ระทึกขวัญ"], m:158, f:["IMAX"], d:"19 พ.ย.", s:"showing"},
+  {id:"hg", th:"เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม", en:"The Hunger Games: Sunrise on the Reaping", g:["แอ็คชัน", "ผจญภัย", "แฟนตาซี", "วิทยาศาสตร์", "ระทึกขวัญ"], m:158, f:["IMAX", "4DX", "Atmos"], d:"19 พ.ย.", s:"showing"},
   {id:"yw", th:"คุณยายวรนาฏ", en:"Inherit", g:["สยองขวัญ"], m:130, f:["4DX"], d:"19 พ.ย.", s:"showing"},
-  {id:"nd", th:"มืดค่ำ อย่า! ย่างกราย", en:"Never After Dark", g:["สยองขวัญ"], m:105, f:[], d:"19 พ.ย.", s:"showing"},
-  {id:"eb", th:"เอเบนีเซอร์และคืนคริสต์มาส", en:"Ebenezer: A Christmas Carol", g:["แฟนตาซี"], m:116, f:[], d:"12 พ.ย.", s:"showing"},
-  {id:"hr", th:"สูตรโกงปล้นแบงก์", en:"How to Rob a Bank", g:["แอ็คชัน", "อาชญากรรม", "ระทึกขวัญ"], m:122, f:[], d:"12 พ.ย.", s:"showing"},
-  {id:"mw", th:"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่ การหวนคืนแห่งวัลเพอร์กิส", en:"Puella Magi Madoka Magica the Movie: Walpurgisnacht Rising", g:["แอ็คชัน", "ผจญภัย", "แอนิเมชัน", "ชีวิต", "แฟนตาซี"], m:120, f:[], d:"12 พ.ย.", s:"showing"},
-  {id:"rm", th:"รามายณะ ปฐมบทแห่งตำนาน", en:"Ramayana: Rise of a Legend", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "แฟนตาซี"], m:165, f:["IMAX", "3D", "4DX", "ScreenX", "Atmos"], d:"5 พ.ย.", s:"showing"},
+  {id:"rm", th:"รามายณะ ปฐมบทแห่งตำนาน", en:"Ramayana: Rise of a Legend", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "แฟนตาซี"], m:165, f:["IMAX", "3D", "4DX", "Atmos"], d:"5 พ.ย.", s:"showing"},
   {id:"gz", th:"ก็อดซิลล่า ไมนัส ซีโร่", en:"Godzilla Minus Zero", g:["แอ็คชัน", "ผจญภัย", "สยองขวัญ", "วิทยาศาสตร์", "ระทึกขวัญ"], m:135, f:["IMAX", "4DX"], d:"4 พ.ย.", s:"showing"},
-  {id:"tm", th:"TAME เลี้ยงไม่เชื่อง", en:"Tame", g:["สยองขวัญ"], m:103, f:[], d:"29 ต.ค.", s:"showing"},
-  {id:"ty", th:"ธี่หยด สมิงเขาขวาง", en:"Tee Yod: Saming the Werebeast", g:["แอ็คชัน", "สยองขวัญ"], m:111, f:["4DX", "Atmos"], d:"30 ก.ย.", s:"showing"},
-  {id:"rl", th:"เรียน แลก ผี", en:"Rean Lag Phee", g:["สยองขวัญ"], m:105, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"vn", th:"คืนเดือด 2", en:"Violent Night 2", g:["แอ็คชัน", "ตลก", "แฟนตาซี"], m:110, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"ab", th:"นรกห้วงลึก", en:"", g:["แอ็คชัน", "ระทึกขวัญ"], m:95, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"yl", th:"ระหว่างดาว ระหว่างเรา", en:"You Like a Star", g:["ชีวิต", "โรแมนติก"], m:135, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"yc", th:"You Can See Everything", en:"", g:["อาชญากรรม", "สารคดี"], m:174, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"dn", th:"ดูน", en:"Dune", g:["ผจญภัย", "ชีวิต", "วิทยาศาสตร์"], m:155, f:["IMAX"], d:"3 ธ.ค.", s:"soon"},
-  {id:"ds", th:"ฤดูประหลาด", en:"", g:["สารคดี", "เพลง"], m:84, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"dc", th:"ยอดนักสืบจิ๋วโคนัน บทส่งท้ายสีชาด", en:"", g:["แอนิเมชัน", "ตลก", "ชีวิต", "โรแมนติก"], m:65, f:[], d:"3 ธ.ค.", s:"soon"},
-  {id:"sw", th:"สวิงสวรรค์ ชนชั้นใต้ตีน", en:"", g:["ตลก", "ชีวิต"], m:100, f:[], d:"3 ธ.ค.", s:"soon"},
   {id:"kb", th:"มาสค์ไรเดอร์คาบูโตะ 20th ผู้สืบทอดวิถีสวรรค์", en:"Masked Rider Kabuto 20th: Inheritor of Heaven", g:["แอ็คชัน", "วิทยาศาสตร์"], m:62, f:[], d:"10 ธ.ค.", s:"soon"},
   {id:"ol", th:"จดหมายรัก... จากฉันถึงเธอ", en:"One Last Love Letter", g:["ชีวิต", "โรแมนติก"], m:122, f:[], d:"10 ธ.ค.", s:"soon"},
   {id:"fj", th:"รักกันดีที่ฟยอร์ด", en:"Fjord", g:["ชีวิต", "ระทึกขวัญ"], m:146, f:[], d:"10 ธ.ค.", s:"soon"},
   {id:"sp", th:"สปีชีส์", en:"Species", g:["สยองขวัญ", "วิทยาศาสตร์"], m:103, f:[], d:"10 ธ.ค.", s:"soon"},
-  {id:"d2", th:"ดูน ภาคสอง", en:"Dune: Part Two", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "แฟนตาซี", "วิทยาศาสตร์"], m:166, f:[], d:"10 ธ.ค.", s:"soon"},
-  {id:"ad", th:"อเวนเจอร์ส ดูมส์เดย์", en:"Avengers: Doomsday", g:["แอ็คชัน", "ผจญภัย", "วิทยาศาสตร์"], m:165, f:["4DX"], d:"17 ธ.ค.", s:"later"},
-  {id:"du", th:"ดูน ภาคสาม", en:"Dune: Part Three", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "วิทยาศาสตร์", "ระทึกขวัญ"], m:140, f:["IMAX", "4DX"], d:"17 ธ.ค.", s:"later"},
+  {id:"d2", th:"ดูน ภาคสอง", en:"Dune: Part Two", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "แฟนตาซี", "วิทยาศาสตร์"], m:166, f:["IMAX", "4DX", "Atmos"], d:"10 ธ.ค.", s:"soon"},
+  {id:"ad", th:"อเวนเจอร์ส ดูมส์เดย์", en:"Avengers: Doomsday", g:["แอ็คชัน", "ผจญภัย", "วิทยาศาสตร์"], m:165, f:["4DX"], d:"17 ธ.ค.", s:"soon"},
+  {id:"du", th:"ดูน ภาคสาม", en:"Dune: Part Three", g:["แอ็คชัน", "ผจญภัย", "ชีวิต", "วิทยาศาสตร์", "ระทึกขวัญ"], m:140, f:["IMAX", "4DX"], d:"17 ธ.ค.", s:"soon"},
   {id:"jm", th:"เกมดูดโลก ผจญภัยหลุดโลก", en:"Jumanji 3", g:["แอ็คชัน", "ผจญภัย", "ตลก", "แฟนตาซี"], m:0, f:[], d:"24 ธ.ค.", s:"later"},
   {id:"hs", th:"Hershey", en:"Hershey", g:["ชีวิต"], m:110, f:[], d:"24 ธ.ค.", s:"later"},
   {id:"sg", th:"สมิงที่เสิงสาง", en:"Dawn of Soengsang", g:["แอ็คชัน", "ตลก", "สยองขวัญ"], m:0, f:[], d:"31 ธ.ค.", s:"later"},
-  {id:"pe", th:"กล่อมผี", en:"Pendulum", g:["สยองขวัญ", "ระทึกขวัญ"], m:109, f:[], d:"31 ธ.ค.", s:"later"},
   {id:"db", th:"เปิดซิง ให้โลกจำ", en:"The Debut", g:["ตลก", "เพลง"], m:105, f:[], d:"31 ธ.ค.", s:"later"},
   {id:"cd", th:"Coward", en:"", g:["ชีวิต", "โรแมนติก"], m:120, f:[], d:"31 ธ.ค.", s:"later"},
-  {id:"an", th:"แอ็งกรี เบิร์ดส เดอะ มูวี่ 3", en:"The Angry Birds Movie 3", g:["แอ็คชัน", "ผจญภัย", "แอนิเมชัน", "ตลก", "แฟนตาซี"], m:0, f:[], d:"31 ธ.ค.", s:"later"}
+  {id:"an", th:"แอ็งกรี เบิร์ดส เดอะ มูวี่ 3", en:"The Angry Birds Movie 3", g:["แอ็คชัน", "ผจญภัย", "แอนิเมชัน", "ตลก", "แฟนตาซี"], m:0, f:[], d:"31 ธ.ค.", s:"later"},
+  {id:"pe", th:"กล่อมผี", en:"Pendulum", g:["สยองขวัญ", "ระทึกขวัญ"], m:109, f:[], d:"7 ม.ค.", s:"later"},
+  {id:"sm", th:"สไปเดอร์-แมน แบรนด์ นิว แบรนด์ นิว เดย์", en:"Spider-Man: Brand New Day", g:["แอ็คชัน", "ผจญภัย", "แฟนตาซี", "วิทยาศาสตร์"], m:152, f:[], d:"7 ม.ค.", s:"later"},
+  {id:"cy", th:"Coyote vs Acme", en:"Coyote vs Acme", g:["ผจญภัย", "แอนิเมชัน", "ตลก"], m:103, f:[], d:"7 ม.ค.", s:"later"}
 ];
 
 var POSTERS = {
@@ -1001,7 +997,7 @@ function renderGrid(animate){
     b.type="button";
     b.style.setProperty("--i", Math.min(i,14));
     b.setAttribute("aria-label","ดูรายละเอียด "+m.th);
-    if(m.s==="showing" && ["25 พ.ย.","26 พ.ย.","27 พ.ย."].indexOf(m.d)>-1) b.appendChild(el("span","badge","เข้าใหม่"));
+    if(m.s==="showing" && ["2 ธ.ค.","3 ธ.ค.","4 ธ.ค."].indexOf(m.d)>-1) b.appendChild(el("span","badge","เข้าใหม่"));
     b.appendChild(el("span","p-genre",catLabel(m)));
     var names=el("span","p-names");
     names.appendChild(el("span","p-title",m.th));
@@ -1031,7 +1027,7 @@ function openMovie(m){
   function row(k,v){
     var d=el("div","fact"); d.appendChild(el("dt","",k)); d.appendChild(el("dd","",v)); facts.appendChild(d);
   }
-  row("วันเข้าฉาย", m.d+" 2569");
+  row("วันเข้าฉาย", m.d+(m.d.indexOf("ม.ค.")>-1?" 2570":" 2569"));
   row("ประเภท", m.g.join(", "));
   row("ความยาว", dur(m.m));
   row("ระบบที่มีฉาย", m.f.length ? ["โรงปกติ"].concat(m.f).join(", ") : "โรงปกติ");
